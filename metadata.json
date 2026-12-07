@@ -1,0 +1,6 @@
+{
+  "name": "IronLog",
+  "description": "Minimal dark-mode gym progress tracker for logging weights, reps, and progressive overload trends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
